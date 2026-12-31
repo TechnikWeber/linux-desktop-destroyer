@@ -6,6 +6,7 @@
   <a href="https://github.com/TechnikWeber/linux-desktop-destroyer/actions/workflows/ci.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/TechnikWeber/linux-desktop-destroyer/ci.yml?branch=main&label=build"></a>
   <img alt="Platform: Linux · X11 | Wayland" src="https://img.shields.io/badge/platform-Linux%20%C2%B7%20X11%20%7C%20Wayland-blue">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 The 90s classic, now for Linux. Hammer, chain-saw, machine gun, flame-thrower,
